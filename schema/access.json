@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "selectelv2-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.selectelv2-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.selectelv2-dns.access.password",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "accountId",
+        "valueType": "text",
+        "labelKey": "plugin.selectelv2-dns.access.accountId",
+        "required": true
+      },
+      {
+        "name": "projectId",
+        "valueType": "text",
+        "labelKey": "plugin.selectelv2-dns.access.projectId",
+        "required": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "plugin.selectelv2-dns.name": "Selectel v2",
+  "plugin.selectelv2-dns.description": "通过 Selectel v2 完成 ACME DNS-01 验证。",
+  "plugin.selectelv2-dns.access.username": "用户名",
+  "plugin.selectelv2-dns.access.password": "密码",
+  "plugin.selectelv2-dns.access.accountId": "账户 ID",
+  "plugin.selectelv2-dns.access.projectId": "项目 ID",
+  "plugin.selectelv2-dns.config.baseUrl": "基础 URL",
+  "plugin.selectelv2-dns.config.authRegion": "认证 区域",
+  "plugin.selectelv2-dns.config.authUrl": "认证 URL",
+  "plugin.selectelv2-dns.config.userDomainName": "用户 域名 名称",
+  "plugin.selectelv2-dns.config.httpTimeout": "HTTP 超时"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "selectelv2-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "baseUrl",
+        "valueType": "text",
+        "labelKey": "plugin.selectelv2-dns.config.baseUrl",
+        "inputType": "url"
+      },
+      {
+        "name": "authRegion",
+        "valueType": "text",
+        "labelKey": "plugin.selectelv2-dns.config.authRegion"
+      },
+      {
+        "name": "authUrl",
+        "valueType": "text",
+        "labelKey": "plugin.selectelv2-dns.config.authUrl"
+      },
+      {
+        "name": "userDomainName",
+        "valueType": "text",
+        "labelKey": "plugin.selectelv2-dns.config.userDomainName"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.selectelv2-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "plugin.selectelv2-dns.name": "Selectel v2",
+  "plugin.selectelv2-dns.description": "ACME DNS-01 via Selectel v2.",
+  "plugin.selectelv2-dns.access.username": "Openstack username",
+  "plugin.selectelv2-dns.access.password": "Openstack username's password",
+  "plugin.selectelv2-dns.access.accountId": "Selectel account ID (INT)",
+  "plugin.selectelv2-dns.access.projectId": "Cloud project ID (UUID)",
+  "plugin.selectelv2-dns.config.baseUrl": "API endpoint URL",
+  "plugin.selectelv2-dns.config.authRegion": "Location for auth endpoint like ResellAPI or Keystone (default: 'ru-1')",
+  "plugin.selectelv2-dns.config.authUrl": "Identity endpoint (default: 'https://cloud.api.selcloud.ru/identity/v3/')",
+  "plugin.selectelv2-dns.config.userDomainName": "To specify the domain name (account ID) where the user is located. (default: SELECTELV2_ACCOUNT_ID)",
+  "plugin.selectelv2-dns.config.httpTimeout": "API request timeout in seconds"
+}

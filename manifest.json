@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "selectelv2-dns",
+  "access_provider_type": "selectelv2-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "selectelv2-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.selectelv2-dns.name",
+  "description": "ACME DNS-01 via Selectel v2."
+}
